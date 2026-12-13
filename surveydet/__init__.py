@@ -9,6 +9,14 @@ from .scoring import ScoringConfig, build_quality_report, compute_row_quality
 from .timing import TimingConfig, detect_fast_completion
 from .validators import iter_sliding_windows, validate_dataframe, validate_non_empty_df
 
+
+from .statistics import (
+    describe_survey,
+    analyze_missing_values,
+    analyze_response_distribution
+)
+
+
 __all__ = [
     "AuditResult",
     "ConfigurationError",
@@ -29,4 +37,7 @@ __all__ = [
     "iter_sliding_windows",
     "validate_dataframe",
     "validate_non_empty_df",
+    "analyze_missing_values",
+    "analyze_response_distribution",
+    "describe_survey",
 ]
