@@ -37,4 +37,7 @@ __all__ = [
     "iter_sliding_windows",
     "validate_dataframe",
     "validate_non_empty_df",
+    "analyze_missing_values",
+    "analyze_response_distribution",
+    "describe_survey",
 ]
